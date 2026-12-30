@@ -42,7 +42,7 @@ jobs:
             echo "Nothing changed."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "esmailga"
+          git config user.email "59630658+esmailga@users.noreply.github.com"
           git commit --quiet --message "chore: refresh profile visuals"
           git push --quiet
